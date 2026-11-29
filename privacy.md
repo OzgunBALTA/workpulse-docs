@@ -64,6 +64,7 @@ WorkPulse requests the following Jira Cloud permissions via its manifest:
 WorkPulse does not keep copies of Jira data outside Atlassian Cloud:
 * User data deletion, rectification, or export requests for Jira data are governed directly by your Atlassian Jira Cloud administration.
 * Requests concerning the records in section 5 can be sent to the support contact below; a WorkPulse administrator can also edit or remove them in the app.
+* WorkPulse takes part in Atlassian's personal data reporting. Every week it reports the Atlassian account IDs it stores. When Atlassian reports an account as closed, WorkPulse deletes that person's records (role, settings, leaves, timesheet approvals, allocations, preferences) and anonymises remaining references such as audit log entries. When a profile has changed, cached names and avatars are dropped and read again from Jira.
 * Uninstalling the application deletes all app storage associated with your Jira site per Atlassian Forge data retention policies.
 
 ---
